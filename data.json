@@ -1,0 +1,493 @@
+{
+  "updatedAt": "2026-12-31",
+  "email": "komoso12345@naver.com",
+  "brand": {
+    "handle": "@somehowinjoseon",
+    "title": {
+      "ko": "@somehowinjoseon · 미디어 킷 | 어쩌다 조선",
+      "en": "@somehowinjoseon · Media Kit | Eojjeoda Joseon"
+    },
+    "description": {
+      "ko": "조선 시대 배경 AI 드라마 「어쩌다 조선」을 만드는 @somehowinjoseon의 미디어 킷. 브랜드 영상, AI 툴 리뷰, 채널 협업 문의.",
+      "en": "Media kit of @somehowinjoseon, creator of the Joseon-era AI drama series Eojjeoda Joseon. Brand films, AI tool reviews and channel collaborations."
+    }
+  },
+  "hero": {
+    "eyebrow": {
+      "ko": "AI DRAMA CREATOR · MEDIA KIT",
+      "en": "AI DRAMA CREATOR · MEDIA KIT"
+    },
+    "lead": {
+      "ko": "조선 시대 배경 AI 드라마 · YouTube 「어쩌다\u00A0조선」",
+      "en": "AI drama set in Joseon · YouTube “Eojjeoda Joseon”"
+    },
+    "description": {
+      "ko": "호롱불 아래 들려주던 조선의 기담과 애절한 야담을 AI 영상으로 다시 피워 냅니다. 잊혀 가는 이야기를 현대의 감각으로 들려주는 채널, 그 이야기 위에 브랜드의 메시지를 자연스럽게 얹습니다.",
+      "en": "I bring back Joseon-era ghost tales and tender folk stories as AI films—old yarns retold with a modern sense of story, and a natural place for a brand's message to sit inside them."
+    },
+    "primaryCta": {
+      "ko": "협업 문의하기",
+      "en": "Start a collaboration"
+    },
+    "copyCta": {
+      "ko": "이메일 복사",
+      "en": "Copy email"
+    },
+    "tocTitle": {
+      "ko": "이 미디어 킷에서",
+      "en": "In this kit"
+    }
+  },
+  "copy": {
+    "buttonCopied": {
+      "ko": "복사됨",
+      "en": "Copied"
+    },
+    "success": {
+      "ko": "이메일이 복사되었습니다",
+      "en": "Email address copied"
+    },
+    "fail": {
+      "ko": "복사에 실패했어요. 이메일을 직접 선택해 주세요.",
+      "en": "Copy failed. Please select the email address manually."
+    }
+  },
+  "metrics": {
+    "caption": {
+      "ko": "YouTube 채널 지표",
+      "en": "YouTube channel snapshot"
+    },
+    "asOf": {
+      "ko": "기준일",
+      "en": "As of"
+    },
+    "sourceNote": {
+      "ko": "YouTube 「어쩌다 조선」 채널 페이지 실측",
+      "en": "Measured on the YouTube channel page “Eojjeoda Joseon”"
+    },
+    "items": [
+      {
+        "id": "subscribers",
+        "label": {
+          "ko": "YouTube 구독자",
+          "en": "YouTube subscribers"
+        },
+        "value": {
+          "ko": "3.5천 명",
+          "en": "3.5K"
+        },
+        "note": {
+          "ko": "youtube.com/@어쩌다조선",
+          "en": "youtube.com/@어쩌다조선"
+        }
+      },
+      {
+        "id": "totalViews",
+        "label": {
+          "ko": "누적 조회수",
+          "en": "Total views"
+        },
+        "value": 1551307,
+        "note": {
+          "ko": "채널 개설 2026.10.7 이후",
+          "en": "Since the channel opened on Oct 7, 2026"
+        }
+      },
+      {
+        "id": "uploads",
+        "label": {
+          "ko": "업로드",
+          "en": "Uploads"
+        },
+        "value": {
+          "ko": "184개",
+          "en": "184 videos"
+        },
+        "note": {
+          "ko": "매주 화·금요일 정규 업로드",
+          "en": "New episodes every Tuesday & Friday"
+        }
+      }
+    ]
+  },
+  "sections": {
+    "channel": {
+      "number": "01",
+      "eyebrow": "MAIN CHANNEL",
+      "navLabel": {
+        "ko": "대표 영상",
+        "en": "Videos"
+      },
+      "title": {
+        "ko": "메인 채널 · YouTube 「어쩌다\u00A0조선」",
+        "en": "Main Channel · YouTube “Eojjeoda Joseon”"
+      },
+      "description": {
+        "ko": "호롱불 아래 들려주는 조선의 기담과 애절한 야담. 잊혀 가는 조선의 야담과 민담을 AI 영상으로 새롭게 되살려 전합니다. 가장 많이 본 대표 영상을 모았습니다.",
+        "en": "Joseon-era ghost tales and tender folk stories told by lamplight—old yarns and fables revived as AI films. Here are the six most-watched stories."
+      },
+      "channelCta": {
+        "ko": "YouTube 채널 보기",
+        "en": "Visit YouTube channel"
+      },
+      "channelPending": {
+        "ko": "채널 링크 준비 중",
+        "en": "Channel link pending"
+      },
+      "channelStats": {
+        "ko": "@어쩌다조선 · 구독자 3.5천 명 · 영상 184개",
+        "en": "@어쩌다조선 · 3.5K subscribers · 184 videos"
+      },
+      "videosNote": {
+        "ko": "조회수·업로드 시점은 2026-12-31 YouTube 채널 표시 기준 · 조회수 상위 6편",
+        "en": "View counts and upload timing as shown on YouTube, 2026-12-31 · Top 6 by views"
+      },
+      "otherChannelsLabel": {
+        "ko": "보조 채널",
+        "en": "Also here"
+      },
+      "pendingBadge": {
+        "ko": "준비 중",
+        "en": "Pending"
+      },
+      "videosEmpty": {
+        "ko": "등록된 대표 영상이 없습니다.",
+        "en": "No featured videos yet."
+      }
+    },
+    "services": {
+      "number": "02",
+      "eyebrow": "SERVICES",
+      "navLabel": {
+        "ko": "협업 방식",
+        "en": "Services"
+      },
+      "title": {
+        "ko": "협업 방식 3가지",
+        "en": "Three ways to collaborate"
+      },
+      "description": {
+        "ko": "짧은 브랜드 드라마부터 AI 툴 실사용 리뷰, 채널 캠페인까지. 이야기가 필요한 자리에 맞춰 함께 만들 수 있습니다.",
+        "en": "From short brand dramas to hands-on AI tool reviews and channel campaigns—let's build the format that fits your story."
+      }
+    },
+    "contact": {
+      "number": "03",
+      "eyebrow": "CONTACT",
+      "navLabel": {
+        "ko": "문의",
+        "en": "Contact"
+      },
+      "title": {
+        "ko": "협업 문의",
+        "en": "Work with me"
+      },
+      "description": {
+        "ko": "브랜드 영상, AI 툴 리뷰, 채널 협업 제안은 아래 이메일로 보내 주세요. 영업일 기준 2~3일 안에 답장드립니다.",
+        "en": "Send brand video, AI tool review and channel collaboration proposals to the email below. I usually reply within 2–3 business days."
+      }
+    }
+  },
+  "channels": [
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "role": "main",
+      "handle": "@어쩌다조선",
+      "url": "https://www.youtube.com/@%EC%96%B4%EC%A9%8C%EB%8B%A4%EC%A1%B0%EC%84%A0",
+      "visible": true
+    },
+    {
+      "id": "x",
+      "name": "X",
+      "role": "secondary",
+      "handle": "@LazySloath",
+      "url": "https://x.com/LazySloath",
+      "visible": true,
+      "mark": "X"
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "role": "secondary",
+      "handle": "@somehowinjoseon",
+      "url": "https://www.tiktok.com/@somehowinjoseon",
+      "visible": true,
+      "mark": "T"
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "role": "secondary",
+      "handle": "",
+      "url": "https://www.facebook.com/profile.php?id=61597807860454",
+      "visible": true,
+      "mark": "f"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "role": "secondary",
+      "handle": "@somehow_in_joseon",
+      "url": "https://www.instagram.com/somehow_in_joseon",
+      "visible": true,
+      "mark": "I"
+    }
+  ],
+  "videos": [
+    {
+      "id": "kxllIQpEhlw",
+      "title": {
+        "ko": "「인어공주 – 남은 생이 절반이라도」",
+        "en": "“The Little Mermaid – Even If Half My Life Remains”"
+      },
+      "tag": {
+        "ko": "조선 야담",
+        "en": "Joseon tale"
+      },
+      "duration": "15:38",
+      "date": {
+        "ko": "2026.12.25",
+        "en": "Dec 25, 2026"
+      },
+      "views": {
+        "ko": "조회수 40,709회",
+        "en": "40,709 views"
+      },
+      "url": "https://www.youtube.com/watch?v=kxllIQpEhlw",
+      "thumbnail": "https://i.ytimg.com/vi/kxllIQpEhlw/hq720.jpg"
+    },
+    {
+      "id": "CUJrse36yNU",
+      "title": {
+        "ko": "「도깨비 신랑 — 은혜 갚은 도깨비」",
+        "en": "“The Dokkaebi Bridegroom — A Goblin Who Repays a Kindness”"
+      },
+      "tag": {
+        "ko": "조선 야담",
+        "en": "Joseon tale"
+      },
+      "duration": "12:04",
+      "date": {
+        "ko": "약 1개월 전",
+        "en": "About 1 month ago"
+      },
+      "views": {
+        "ko": "조회수 3.6만회",
+        "en": "36K views"
+      },
+      "url": "https://www.youtube.com/watch?v=CUJrse36yNU",
+      "thumbnail": "https://i.ytimg.com/vi/CUJrse36yNU/hq720.jpg"
+    },
+    {
+      "id": "ogKNjluoCHg",
+      "title": {
+        "ko": "「장산범 — 사랑받고 싶었던 괴물」",
+        "en": "“Jangsanbeom — The Monster Who Wanted to Be Loved”"
+      },
+      "tag": {
+        "ko": "조선 괴담",
+        "en": "Joseon horror"
+      },
+      "duration": "11:21",
+      "date": {
+        "ko": "2026.12.22",
+        "en": "Dec 22, 2026"
+      },
+      "views": {
+        "ko": "조회수 35,617회",
+        "en": "35,617 views"
+      },
+      "url": "https://www.youtube.com/watch?v=ogKNjluoCHg",
+      "thumbnail": "https://i.ytimg.com/vi/ogKNjluoCHg/hq720.jpg"
+    },
+    {
+      "id": "uhgsjvJ-AHc",
+      "title": {
+        "ko": "「조선의 신데렐라 — 꽃신의 주인을 찾습니다」",
+        "en": "“Joseon's Cinderella — Looking for the Owner of the Flower Shoes”"
+      },
+      "tag": {
+        "ko": "조선 야담",
+        "en": "Joseon tale"
+      },
+      "duration": "13:23",
+      "date": {
+        "ko": "2026.12.19",
+        "en": "Dec 19, 2026"
+      },
+      "views": {
+        "ko": "조회수 28,458회",
+        "en": "28,458 views"
+      },
+      "url": "https://www.youtube.com/watch?v=uhgsjvJ-AHc",
+      "thumbnail": "https://i.ytimg.com/vi/uhgsjvJ-AHc/hq720.jpg"
+    },
+    {
+      "id": "fvn5UWpcJCw",
+      "title": {
+        "ko": "EP 08 처녀귀신도 반한 조선의 매운 짬뽕 퇴마?!",
+        "en": "EP 08 — Even a Virgin Ghost Fell for Joseon's Spicy Jjamppong Exorcism?!"
+      },
+      "tag": {
+        "ko": "어쩌다 조선 EP",
+        "en": "Eojjeoda Joseon EP"
+      },
+      "duration": "4:55",
+      "date": {
+        "ko": "약 2개월 전",
+        "en": "About 2 months ago"
+      },
+      "views": {
+        "ko": "조회수 2.2만회",
+        "en": "22K views"
+      },
+      "url": "https://www.youtube.com/watch?v=fvn5UWpcJCw",
+      "thumbnail": "https://i.ytimg.com/vi/fvn5UWpcJCw/hq720.jpg"
+    },
+    {
+      "id": "MV4kmTNfe3Y",
+      "title": {
+        "ko": "EP 04 눈 떠보니 조선시대, 빨간 떡 하나 만들었더니 일이 커졌다",
+        "en": "EP 04 — I Woke Up in Joseon and Made One Red Rice Cake—Then It Snowballed"
+      },
+      "tag": {
+        "ko": "어쩌다 조선 EP",
+        "en": "Eojjeoda Joseon EP"
+      },
+      "duration": "4:09",
+      "date": {
+        "ko": "약 2개월 전",
+        "en": "About 2 months ago"
+      },
+      "views": {
+        "ko": "조회수 1.6만회",
+        "en": "16K views"
+      },
+      "url": "https://www.youtube.com/watch?v=MV4kmTNfe3Y",
+      "thumbnail": "https://i.ytimg.com/vi/MV4kmTNfe3Y/hq720.jpg"
+    }
+  ],
+  "services": [
+    {
+      "id": "production",
+      "icon": "play",
+      "title": {
+        "ko": "AI 드라마·쇼츠 브랜드 영상",
+        "en": "AI Drama & Short Brand Films"
+      },
+      "meta": {
+        "ko": "조선 서사 × 브랜드 메시지 · 15~60초",
+        "en": "Joseon storytelling × brand message · 15–60s"
+      },
+      "description": {
+        "ko": "「어쩌다 조선」의 서사 문법으로 브랜드 메시지를 담은 짧은 드라마와 쇼츠를 만듭니다. 기획과 대본, 화면 구성부터 한·영 자막까지 한 번에 정리합니다.",
+        "en": "Short dramas and shorts that carry your brand message in the storytelling style of Eojjeoda Joseon—from concept and script to frames and Korean/English subtitles."
+      },
+      "tags": {
+        "ko": ["드라마형 광고", "쇼츠", "브랜드 스토리"],
+        "en": ["Story-driven ad", "Shorts", "Brand story"]
+      }
+    },
+    {
+      "id": "review",
+      "icon": "compare",
+      "title": {
+        "ko": "AI 툴 실사용 리뷰·비교",
+        "en": "Hands-on AI Tool Reviews & Comparisons"
+      },
+      "meta": {
+        "ko": "직접 써 보고 같은 조건에서 비교",
+        "en": "Tested first-hand, compared side by side"
+      },
+      "description": {
+        "ko": "AI 영상·이미지 툴을 직접 써 보고 같은 프롬프트로 결과를 나란히 비교합니다. 기능과 한계, 실제 작업 흐름을 솔직하게 보여줍니다.",
+        "en": "I use the tool myself and line up the results from the same prompt side by side—an honest look at what works, where the limits are and how it fits a real workflow."
+      },
+      "tags": {
+        "ko": ["실사용 리뷰", "동일 프롬프트 비교", "워크플로 공개"],
+        "en": ["Hands-on review", "Same-prompt test", "Workflow"]
+      }
+    },
+    {
+      "id": "campaign",
+      "icon": "campaign",
+      "title": {
+        "ko": "채널 협업 캠페인",
+        "en": "Channel Collaboration Campaigns"
+      },
+      "meta": {
+        "ko": "협업 영상 · 캠페인 시리즈 · 공동 콘텐츠",
+        "en": "Collab videos · campaign series · joint content"
+      },
+      "description": {
+        "ko": "브랜드·다른 크리에이터와 채널 협업 영상, 캠페인 시리즈, 공동 콘텐츠를 기획하고 함께 운영합니다.",
+        "en": "Planning and running channel collaboration videos, campaign series and joint content with brands and fellow creators."
+      },
+      "tags": {
+        "ko": ["채널 협업", "캠페인", "공동 콘텐츠"],
+        "en": ["Partnerships", "Campaigns", "Joint content"]
+      }
+    }
+  ],
+  "contact": {
+    "emailLabel": {
+      "ko": "이메일",
+      "en": "Email"
+    },
+    "copyCta": {
+      "ko": "이메일 복사",
+      "en": "Copy email"
+    },
+    "mailSubject": {
+      "ko": "협업 문의 — 어쩌다 조선 (@somehowinjoseon)",
+      "en": "Collaboration inquiry — Eojjeoda Joseon (@somehowinjoseon)"
+    },
+    "checklistTitle": {
+      "ko": "문의 시 함께 보내주시면 좋은 것",
+      "en": "Helpful to include in your email"
+    },
+    "checklist": [
+      {
+        "title": {
+          "ko": "브랜드·제품 소개",
+          "en": "Brand or product"
+        },
+        "desc": {
+          "ko": "어떤 브랜드·제품인지, 전하고 싶은 핵심 메시지를 한두 줄로 적어 주세요.",
+          "en": "A line or two on what it is and the key message you want to land."
+        }
+      },
+      {
+        "title": {
+          "ko": "희망 일정·형식",
+          "en": "Timeline & format"
+        },
+        "desc": {
+          "ko": "원하는 게시 시기와 영상 형식(드라마형·쇼츠·리뷰 등)을 알려 주세요.",
+          "en": "When you hope to publish and in what format (story film, shorts, review, etc.)."
+        }
+      },
+      {
+        "title": {
+          "ko": "예산·조건",
+          "en": "Budget & terms"
+        },
+        "desc": {
+          "ko": "예상 예산 범위와 꼭 필요한 조건(영상 길이, 공개 채널, 심의 등)을 적어 주세요.",
+          "en": "Your budget range and any must-haves such as length, channels and review steps."
+        }
+      }
+    ]
+  },
+  "footer": {
+    "updatedLabel": {
+      "ko": "Updated",
+      "en": "Updated"
+    },
+    "note": {
+      "ko": "이 페이지의 수치·링크는 data.json에서 관리됩니다.",
+      "en": "Figures and links on this page are managed in data.json."
+    }
+  }
+}
