@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-02",
   "email": "komoso12345@naver.com",
   "brand": {
     "handle": "@somehowinjoseon",
@@ -18,7 +18,7 @@
       "en": "AI DRAMA CREATOR · MEDIA KIT"
     },
     "lead": {
-      "ko": "조선 시대 배경 AI 드라마 · YouTube 「어쩌다\u00A0조선」",
+      "ko": "조선 시대 배경 AI 드라마 · YouTube 「어쩌다 조선」",
       "en": "AI drama set in Joseon · YouTube “Eojjeoda Joseon”"
     },
     "description": {
@@ -73,8 +73,8 @@
           "en": "YouTube subscribers"
         },
         "value": {
-          "ko": "3.5천 명",
-          "en": "3.5K"
+          "ko": "3.53천 명",
+          "en": "3.53K"
         },
         "note": {
           "ko": "youtube.com/@어쩌다조선",
@@ -87,7 +87,7 @@
           "ko": "누적 조회수",
           "en": "Total views"
         },
-        "value": 1551307,
+        "value": 1576519,
         "note": {
           "ko": "채널 개설 2026.10.7 이후",
           "en": "Since the channel opened on Oct 7, 2026"
@@ -100,8 +100,8 @@
           "en": "Uploads"
         },
         "value": {
-          "ko": "184개",
-          "en": "184 videos"
+          "ko": "186개",
+          "en": "186 videos"
         },
         "note": {
           "ko": "매주 화·금요일 정규 업로드",
@@ -119,7 +119,7 @@
         "en": "Videos"
       },
       "title": {
-        "ko": "메인 채널 · YouTube 「어쩌다\u00A0조선」",
+        "ko": "메인 채널 · YouTube 「어쩌다 조선」",
         "en": "Main Channel · YouTube “Eojjeoda Joseon”"
       },
       "description": {
@@ -135,12 +135,12 @@
         "en": "Channel link pending"
       },
       "channelStats": {
-        "ko": "@어쩌다조선 · 구독자 3.5천 명 · 영상 184개",
-        "en": "@어쩌다조선 · 3.5K subscribers · 184 videos"
+        "ko": "@어쩌다조선 · 구독자 3.53천 명 · 영상 186개",
+        "en": "@어쩌다조선 · 3.53K subscribers · 186 videos"
       },
       "videosNote": {
-        "ko": "조회수·업로드 시점은 2026-12-31 YouTube 채널 표시 기준 · 조회수 상위 6편",
-        "en": "View counts and upload timing as shown on YouTube, 2026-12-31 · Top 6 by views"
+        "ko": "조회수·업로드 시점은 2027-01-02 YouTube 채널 표시 기준 · 조회수 상위 6편",
+        "en": "View counts and upload dates as shown on YouTube, 2027-01-02 · Top 6 by views"
       },
       "otherChannelsLabel": {
         "ko": "보조 채널",
@@ -251,33 +251,11 @@
         "en": "Dec 25, 2026"
       },
       "views": {
-        "ko": "조회수 40,709회",
-        "en": "40,709 views"
+        "ko": "조회수 50,329회",
+        "en": "50,329 views"
       },
       "url": "https://www.youtube.com/watch?v=kxllIQpEhlw",
       "thumbnail": "https://i.ytimg.com/vi/kxllIQpEhlw/hq720.jpg"
-    },
-    {
-      "id": "CUJrse36yNU",
-      "title": {
-        "ko": "「도깨비 신랑 — 은혜 갚은 도깨비」",
-        "en": "“The Dokkaebi Bridegroom — A Goblin Who Repays a Kindness”"
-      },
-      "tag": {
-        "ko": "조선 야담",
-        "en": "Joseon tale"
-      },
-      "duration": "12:04",
-      "date": {
-        "ko": "약 1개월 전",
-        "en": "About 1 month ago"
-      },
-      "views": {
-        "ko": "조회수 3.6만회",
-        "en": "36K views"
-      },
-      "url": "https://www.youtube.com/watch?v=CUJrse36yNU",
-      "thumbnail": "https://i.ytimg.com/vi/CUJrse36yNU/hq720.jpg"
     },
     {
       "id": "ogKNjluoCHg",
@@ -295,11 +273,33 @@
         "en": "Dec 22, 2026"
       },
       "views": {
-        "ko": "조회수 35,617회",
-        "en": "35,617 views"
+        "ko": "조회수 38,451회",
+        "en": "38,451 views"
       },
       "url": "https://www.youtube.com/watch?v=ogKNjluoCHg",
       "thumbnail": "https://i.ytimg.com/vi/ogKNjluoCHg/hq720.jpg"
+    },
+    {
+      "id": "CUJrse36yNU",
+      "title": {
+        "ko": "「도깨비 신랑 — 은혜 갚은 도깨비」",
+        "en": "“The Dokkaebi Bridegroom — A Goblin Who Repays a Kindness”"
+      },
+      "tag": {
+        "ko": "조선 야담",
+        "en": "Joseon tale"
+      },
+      "duration": "12:04",
+      "date": {
+        "ko": "2026.11.21",
+        "en": "Nov 21, 2026"
+      },
+      "views": {
+        "ko": "조회수 36,951회",
+        "en": "36,951 views"
+      },
+      "url": "https://www.youtube.com/watch?v=CUJrse36yNU",
+      "thumbnail": "https://i.ytimg.com/vi/CUJrse36yNU/hq720.jpg"
     },
     {
       "id": "uhgsjvJ-AHc",
@@ -317,8 +317,8 @@
         "en": "Dec 19, 2026"
       },
       "views": {
-        "ko": "조회수 28,458회",
-        "en": "28,458 views"
+        "ko": "조회수 29,923회",
+        "en": "29,923 views"
       },
       "url": "https://www.youtube.com/watch?v=uhgsjvJ-AHc",
       "thumbnail": "https://i.ytimg.com/vi/uhgsjvJ-AHc/hq720.jpg"
@@ -335,12 +335,12 @@
       },
       "duration": "4:55",
       "date": {
-        "ko": "약 2개월 전",
-        "en": "About 2 months ago"
+        "ko": "2026.10.12",
+        "en": "Oct 12, 2026"
       },
       "views": {
-        "ko": "조회수 2.2만회",
-        "en": "22K views"
+        "ko": "조회수 22,866회",
+        "en": "22,866 views"
       },
       "url": "https://www.youtube.com/watch?v=fvn5UWpcJCw",
       "thumbnail": "https://i.ytimg.com/vi/fvn5UWpcJCw/hq720.jpg"
@@ -357,12 +357,12 @@
       },
       "duration": "4:09",
       "date": {
-        "ko": "약 2개월 전",
-        "en": "About 2 months ago"
+        "ko": "2026.10.10",
+        "en": "Oct 10, 2026"
       },
       "views": {
-        "ko": "조회수 1.6만회",
-        "en": "16K views"
+        "ko": "조회수 16,956회",
+        "en": "16,956 views"
       },
       "url": "https://www.youtube.com/watch?v=MV4kmTNfe3Y",
       "thumbnail": "https://i.ytimg.com/vi/MV4kmTNfe3Y/hq720.jpg"
@@ -385,8 +385,16 @@
         "en": "Short dramas and shorts that carry your brand message in the storytelling style of Eojjeoda Joseon—from concept and script to frames and Korean/English subtitles."
       },
       "tags": {
-        "ko": ["드라마형 광고", "쇼츠", "브랜드 스토리"],
-        "en": ["Story-driven ad", "Shorts", "Brand story"]
+        "ko": [
+          "드라마형 광고",
+          "쇼츠",
+          "브랜드 스토리"
+        ],
+        "en": [
+          "Story-driven ad",
+          "Shorts",
+          "Brand story"
+        ]
       }
     },
     {
@@ -405,8 +413,16 @@
         "en": "I use the tool myself and line up the results from the same prompt side by side—an honest look at what works, where the limits are and how it fits a real workflow."
       },
       "tags": {
-        "ko": ["실사용 리뷰", "동일 프롬프트 비교", "워크플로 공개"],
-        "en": ["Hands-on review", "Same-prompt test", "Workflow"]
+        "ko": [
+          "실사용 리뷰",
+          "동일 프롬프트 비교",
+          "워크플로 공개"
+        ],
+        "en": [
+          "Hands-on review",
+          "Same-prompt test",
+          "Workflow"
+        ]
       }
     },
     {
@@ -425,8 +441,16 @@
         "en": "Planning and running channel collaboration videos, campaign series and joint content with brands and fellow creators."
       },
       "tags": {
-        "ko": ["채널 협업", "캠페인", "공동 콘텐츠"],
-        "en": ["Partnerships", "Campaigns", "Joint content"]
+        "ko": [
+          "채널 협업",
+          "캠페인",
+          "공동 콘텐츠"
+        ],
+        "en": [
+          "Partnerships",
+          "Campaigns",
+          "Joint content"
+        ]
       }
     }
   ],

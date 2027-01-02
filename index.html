@@ -485,7 +485,21 @@
     .badge-duration { right: 12px; bottom: 12px; background: rgba(45, 39, 34, 0.84); color: var(--card); border-radius: 6px; font-variant-numeric: tabular-nums; }
     .video-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 8px; }
     .video-title { font-size: 17px; font-weight: 700; line-height: 1.42; letter-spacing: -0.02em; color: var(--ink); }
-    .video-meta { font-size: 13.5px; color: var(--muted); line-height: 1.5; font-variant-numeric: tabular-nums; }
+    .video-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; font-size: 13.5px; color: var(--muted); line-height: 1.5; font-variant-numeric: tabular-nums; }
+    .video-views {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.3;
+      letter-spacing: 0;
+      white-space: nowrap;
+    }
+    .video-date { white-space: nowrap; }
     .video-empty {
       grid-column: 1 / -1;
       padding: 34px 24px;
@@ -988,11 +1002,14 @@
           var tag = v.tag ? t(v.tag) : '';
           var duration = v.duration ? String(v.duration) : '';
           var thumb = safeUrl(v.thumbnail);
-          var metaParts = [];
           var viewsText = v.views ? t(v.views) : '';
-          if (viewsText) metaParts.push(viewsText);
-          if (v.date) metaParts.push(t(v.date));
-          var meta = metaParts.length ? metaParts.join(' · ') : '';
+          var dateText = v.date ? t(v.date) : '';
+          var meta = (viewsText || dateText)
+            ? '<p class="video-meta">' +
+                (viewsText ? '<span class="video-views">' + esc(viewsText) + '</span>' : '') +
+                (dateText ? '<span class="video-date">' + esc(dateText) + '</span>' : '') +
+              '</p>'
+            : '';
 
           var inner =
             '<div class="video-thumb">' +
@@ -1004,7 +1021,7 @@
             '</div>' +
             '<div class="video-body">' +
               '<h3 class="video-title">' + esc(title) + '</h3>' +
-              (meta ? '<p class="video-meta">' + esc(meta) + '</p>' : '') +
+              meta +
             '</div>';
 
           return url
