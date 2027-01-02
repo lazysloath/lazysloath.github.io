@@ -18,7 +18,7 @@
 3. **01 대표 영상** — YouTube 「어쩌다 조선」 대표 영상 6편(썸네일·제목·조회수 배지·업로드일·길이·재생 링크) + YouTube 채널 보기 버튼 + 보조 채널 4종 칩(X·TikTok·Instagram·Facebook)
 4. **02 협업 방식** — 브랜드 영상 / AI 툴 실사용 리뷰·비교 / 채널 협업 캠페인 3카드
 5. **03 문의 (Work with me)** — 이메일 + 원클릭 복사 + 3줄 체크리스트
-6. **Footer** — `© 2026 @somehowinjoseon · Updated 2027-01-02`
+6. **Footer** — `© 2027 @somehowinjoseon · Updated 2027-01-02`
 
 우측 상단 **KR / EN** 토글로 한국어·영어 문구를 전환합니다.
 
