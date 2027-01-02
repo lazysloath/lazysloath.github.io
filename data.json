@@ -139,8 +139,8 @@
         "en": "@어쩌다조선 · 3.53K subscribers · 186 videos"
       },
       "videosNote": {
-        "ko": "조회수·업로드 시점은 2027-01-02 YouTube 채널 표시 기준 · 조회수 상위 6편",
-        "en": "View counts and upload dates as shown on YouTube, 2027-01-02 · Top 6 by views"
+        "ko": "조회수·업로드 시점은 2027-01-02 YouTube 채널 표시 기준 · 조선 야담·괴담 시리즈 조회수 상위 6편",
+        "en": "View counts and upload dates as shown on YouTube, 2027-01-02 · Top 6 episodes of the Joseon yadam & ghost-story series by views"
       },
       "otherChannelsLabel": {
         "ko": "보조 채널",
@@ -324,48 +324,48 @@
       "thumbnail": "https://i.ytimg.com/vi/uhgsjvJ-AHc/hq720.jpg"
     },
     {
-      "id": "fvn5UWpcJCw",
+      "id": "uWOigUGRe5M",
       "title": {
-        "ko": "EP 08 처녀귀신도 반한 조선의 매운 짬뽕 퇴마?!",
-        "en": "EP 08 — Even a Virgin Ghost Fell for Joseon's Spicy Jjamppong Exorcism?!"
+        "ko": "조선괴담「倀鬼」 창귀",
+        "en": "“Chang-gwi — The Tiger Ghost”"
       },
       "tag": {
-        "ko": "어쩌다 조선 EP",
-        "en": "Eojjeoda Joseon EP"
+        "ko": "조선 괴담",
+        "en": "Joseon horror"
       },
-      "duration": "4:55",
+      "duration": "6:28",
       "date": {
-        "ko": "2026.10.12",
-        "en": "Oct 12, 2026"
-      },
-      "views": {
-        "ko": "조회수 22,866회",
-        "en": "22,866 views"
-      },
-      "url": "https://www.youtube.com/watch?v=fvn5UWpcJCw",
-      "thumbnail": "https://i.ytimg.com/vi/fvn5UWpcJCw/hq720.jpg"
-    },
-    {
-      "id": "MV4kmTNfe3Y",
-      "title": {
-        "ko": "EP 04 눈 떠보니 조선시대, 빨간 떡 하나 만들었더니 일이 커졌다",
-        "en": "EP 04 — I Woke Up in Joseon and Made One Red Rice Cake—Then It Snowballed"
-      },
-      "tag": {
-        "ko": "어쩌다 조선 EP",
-        "en": "Eojjeoda Joseon EP"
-      },
-      "duration": "4:09",
-      "date": {
-        "ko": "2026.10.10",
-        "en": "Oct 10, 2026"
+        "ko": "2026.10.14",
+        "en": "Oct 14, 2026"
       },
       "views": {
         "ko": "조회수 16,956회",
         "en": "16,956 views"
       },
-      "url": "https://www.youtube.com/watch?v=MV4kmTNfe3Y",
-      "thumbnail": "https://i.ytimg.com/vi/MV4kmTNfe3Y/hq720.jpg"
+      "url": "https://www.youtube.com/watch?v=uWOigUGRe5M",
+      "thumbnail": "https://i.ytimg.com/vi/uWOigUGRe5M/hq720.jpg"
+    },
+    {
+      "id": "vW9Uw_loHs4",
+      "title": {
+        "ko": "「구미호 — 네가 머문 겨울」",
+        "en": "“Gumiho — The Winter You Stayed”"
+      },
+      "tag": {
+        "ko": "조선 야담",
+        "en": "Joseon tale"
+      },
+      "duration": "8:39",
+      "date": {
+        "ko": "2026.11.07",
+        "en": "Nov 7, 2026"
+      },
+      "views": {
+        "ko": "조회수 14,345회",
+        "en": "14,345 views"
+      },
+      "url": "https://www.youtube.com/watch?v=vW9Uw_loHs4",
+      "thumbnail": "https://i.ytimg.com/vi/vW9Uw_loHs4/hq720.jpg"
     }
   ],
   "services": [
